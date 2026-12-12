@@ -1,7 +1,7 @@
 {
-  "version": "1.0.18",
-  "releaseDate": "2026-12-12 09:20:37 UTC",
+  "version": "1.0.19",
+  "releaseDate": "2026-12-12 09:34:36 UTC",
   "targetChip": "ESP32-C3",
   "file": "firmware_autodoor_ota.bin",
-  "changelog": "V1.0.18: เพิ่มระบบคำสั่งอัตโนมัติ Webhook เปิด/ปิดประตู (เพิ่มหลายลิงก์ หน่วงเวลา เงื่อนไขช่วงเวลา ลากวางเรียงลำดับได้)"
+  "changelog": "V1.0.19: แก้ไขบั๊ก Stack Overflow ตอนบันทึกคำสั่งอัตโนมัติ Webhook (Door Flows)"
 }
