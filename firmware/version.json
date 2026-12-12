@@ -1,7 +1,7 @@
 {
-  "version": "1.0.19",
-  "releaseDate": "2026-12-12 09:34:36 UTC",
+  "version": "1.0.20",
+  "releaseDate": "2026-12-12 14:47:28 UTC",
   "targetChip": "ESP32-C3",
   "file": "firmware_autodoor_ota.bin",
-  "changelog": "V1.0.19: แก้ไขบั๊ก Stack Overflow ตอนบันทึกคำสั่งอัตโนมัติ Webhook (Door Flows)"
+  "changelog": "V1.0.20: แก้ไข Delay ฝั่งเปิดถูกยกเลิกเมื่อประตูปิด + เพิ่ม Auto-Fallback HTTP 405 (GET->POST) และปรับการแสดงเวลารอ"
 }
