@@ -1,7 +1,7 @@
 {
-  "version": "1.0.17",
-  "releaseDate": "2026-11-24 16:01:43 UTC",
+  "version": "1.0.18",
+  "releaseDate": "2026-12-12 09:20:37 UTC",
   "targetChip": "ESP32-C3",
   "file": "firmware_autodoor_ota.bin",
-  "changelog": "V1.0.17: ปิดประตูไวขึ้น ข้าม Pre-Stop เมื่อประตูเปิดสุดแล้ว (Open) + Pre-Stop ล่วงหน้าระหว่างนับถอยหลัง Auto-Close และป้องกันส่ง STOP ซ้ำ"
+  "changelog": "V1.0.18: เพิ่มระบบคำสั่งอัตโนมัติ Webhook เปิด/ปิดประตู (เพิ่มหลายลิงก์ หน่วงเวลา เงื่อนไขช่วงเวลา ลากวางเรียงลำดับได้)"
 }
