@@ -1,7 +1,7 @@
 {
-  "version": "1.0.20",
-  "releaseDate": "2026-12-12 14:47:28 UTC",
+  "version": "1.0.21",
+  "releaseDate": "2026-12-14 15:19:22 UTC",
   "targetChip": "ESP32-C3",
   "file": "firmware_autodoor_ota.bin",
-  "changelog": "V1.0.20: แก้ไข Delay ฝั่งเปิดถูกยกเลิกเมื่อประตูปิด + เพิ่ม Auto-Fallback HTTP 405 (GET->POST) และปรับการแสดงเวลารอ"
+  "changelog": "V1.0.21: เพิ่ม Retry 3 รอบ + รอ Wi-Fi 15s + POST อัตโนมัติสำหรับ Home Assistant Webhook + แสดงผลทำงานล่าสุด และทริก onOpen จากสวิตช์ภายนอก"
 }
