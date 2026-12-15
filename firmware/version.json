@@ -1,7 +1,7 @@
 {
-  "version": "1.0.21",
-  "releaseDate": "2026-12-14 15:19:22 UTC",
+  "version": "1.0.22",
+  "releaseDate": "2026-12-15 12:35:15 UTC",
   "targetChip": "ESP32-C3",
   "file": "firmware_autodoor_ota.bin",
-  "changelog": "V1.0.21: เพิ่ม Retry 3 รอบ + รอ Wi-Fi 15s + POST อัตโนมัติสำหรับ Home Assistant Webhook + แสดงผลทำงานล่าสุด และทริก onOpen จากสวิตช์ภายนอก"
+  "changelog": "V1.0.22: แก้ไข mDNS (.local) IGMP multicast และแก้ไขการอัปเดตตารางเวลา Tag ทันที"
 }
